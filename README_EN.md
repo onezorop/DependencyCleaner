@@ -15,7 +15,7 @@ Develop a graphical desktop application for quickly scanning dependency cache di
 ## ✨ Key Features
 
 - 🔍 **Smart Scanning**: High-performance concurrent scanning supporting multiple cache directory types
-- 🗂️ **Multi-type Support**: node_modules, CMake build, Rust target, etc.
+- 🗂️ **Multi-type Support**: node_modules, CMake build(Stay tuned!) etc.
 - 📊 **Detailed Statistics**: Display directory size, file count, and other detailed information
 - 🛡️ **Safe Deletion**: Intelligent path checking to prevent accidental deletion of important files
 - 🚀 **High Performance**: Rayon-based parallel processing supporting large-scale scanning
